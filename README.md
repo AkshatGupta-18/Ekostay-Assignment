@@ -1,6 +1,6 @@
 # Ekostay – Full-Stack Assignment
 
-A full-stack web application developed as part of the Ekostay assignment. The application allows users to submit accommodation enquiries and provides a secure admin dashboard to view and manage submitted enquiries.
+A full-stack web application developed as part of the Ekostay assignment. The application allows users to submit accommodation enquiries and provides a secure admin dashboard to view submitted enquiries.
 
 ## Tech Stack
 
@@ -62,7 +62,7 @@ Ensure the following are installed:
 - Node.js (20.19 or later)
 - npm
 
-The application uses a MongoDB Atlas database. Its connection details are provided separately for evaluation.
+The application uses MongoDB Atlas. Database connection details are provided separately for evaluation.
 
 ## Installation and Setup
 
@@ -90,7 +90,7 @@ MONGO_URI=your_mongodb_atlas_connection_string
 JWT_SECRET=your_jwt_secret
 ```
 
-Configure the environment variables using the credentials provided separately.
+Configure the environment variables using the database connection details and JWT secret provided separately.
 
 ### 3. Start the Backend
 
@@ -125,9 +125,15 @@ The frontend will be available at:
 
 ## Admin Login
 
-The admin account has already been created.
+The admin account has already been created. No additional registration or account creation is required.
 
-Use the admin login credentials provided separately to access the dashboard. No additional admin registration or account creation is required.
+After starting both the backend and frontend servers, open the following URL in your browser:
+
+**Admin Login:** `http://localhost:5173/admin/login`
+
+Log in using the admin credentials provided separately.
+
+Upon successful authentication, you will be redirected to the admin dashboard, where you can view submitted accommodation enquiries.
 
 ## Application Features
 
@@ -154,8 +160,9 @@ Use the admin login credentials provided separately to access the dashboard. No 
 - Ensure the backend is running before accessing the frontend.
 - The backend connects to MongoDB Atlas using the `MONGO_URI` environment variable.
 - The frontend communicates with the backend at `http://localhost:5000/api`.
+- The admin login page is available at `http://localhost:5173/admin/login`.
 - The `server/.env` file is excluded from version control and must be configured locally.
-- Database connection details and admin login credentials are shared separately for evaluation.
+- Database connection details, JWT secret, and admin login credentials are shared separately for evaluation.
 
 ## Available Scripts
 
